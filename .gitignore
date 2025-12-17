@@ -1,0 +1,12 @@
+# Secret API Keys
+.env
+
+# Python virtual environment and cache
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
